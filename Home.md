@@ -12,3 +12,5 @@ Oksana - dew drop mechanic to damage player health, start some sprites
 Natalia - create audio/music, NPC chat bubbles
 
 Oksana - finish all sprites, patrolling beetles
+
+Notes: Player lives will be a bee icon times the number and health will be up to 5 honeycombs
